@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131209'/%3E%3Cpath d='M7 21l4-9h10l4 9z' fill='%23D4AF37'/%3E%3Cpath d='M11 12h10l-1.5 3.5h-7z' fill='%23F1D98B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Marcellus&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /*
 VOICE: an old Alexandrian jeweller with a family name: warm, proud, plain Egyptian Arabic.
@@ -245,6 +245,58 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
 .step:hover,.benefit:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.5)}
 .final .box>img{will-change:transform}
 
+/* ===== ornament layer (arabesque, matches the brand banner) ===== */
+body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1' opacity='.075'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='9'/%3E%3Cpath d='M48 0v12M48 84v12M0 48h12M84 48h12'/%3E%3Ccircle cx='0' cy='0' r='18'/%3E%3Ccircle cx='96' cy='0' r='18'/%3E%3Ccircle cx='0' cy='96' r='18'/%3E%3Ccircle cx='96' cy='96' r='18'/%3E%3C/g%3E%3C/svg%3E");background-attachment:fixed}
+.bullion,.marquee{background-color:rgba(0,0,0,.72)}
+h1,h2,.heading-3,.heading-2{font-family:"Aref Ruqaa","Marcellus",serif;font-weight:700}
+:lang(en) h1,:lang(en) h2{font-family:"Marcellus","Aref Ruqaa",serif;font-weight:400}
+.heading-1{line-height:1.3}.heading-2{line-height:1.35}.heading-3{line-height:1.35}
+h2.heading-3,h2.heading-2{color:var(--gold2);text-shadow:0 0 24px rgba(212,175,55,.25)}
+.hero h1 .ln{background:linear-gradient(to right,#F7E3A4,#C9971F);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 0 18px rgba(212,175,55,.3))}
+.sec-head{margin-inline:auto;text-align:center}
+.sec-head::before{content:"";display:block;width:160px;height:24px;margin:0 auto 16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 24'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 12h44M112 12h44'/%3E%3Cpath d='M48 12c8 0 10-7 17-7 5 0 6 6 1 7 5 1 4 7-1 7-7 0-9-7-17-7M112 12c-8 0-10-7-17-7-5 0-6 6-1 7-5 1-4 7 1 7 7 0 9-7 17-7'/%3E%3C/g%3E%3Cg fill='%23D4AF37'%3E%3Crect x='74' y='6' width='12' height='12'/%3E%3Crect x='74' y='6' width='12' height='12' transform='rotate(45 80 12)'/%3E%3C/g%3E%3Ccircle cx='80' cy='12' r='2.5' fill='%23131209'/%3E%3C/svg%3E") center/contain no-repeat}
+.divider{display:flex;justify-content:center;padding:0 24px;color:var(--gold)}
+.divider svg{width:min(520px,100%);height:40px}
+/* corner flourishes */
+.orn{position:relative}
+.orn>.c{position:absolute;width:44px;height:44px;color:var(--gold);pointer-events:none;z-index:2}
+.orn>.c svg{width:100%;height:100%;display:block}
+.orn>.c.tl{top:6px;left:6px}.orn>.c.tr{top:6px;right:6px;transform:scaleX(-1)}
+.orn>.c.bl{bottom:6px;left:6px;transform:scaleY(-1)}.orn>.c.br{bottom:6px;right:6px;transform:scale(-1)}
+.benefit.orn,.step.orn{outline:1px solid rgba(212,175,55,.22);outline-offset:-6px}
+.window{border-color:rgba(212,175,55,.35);outline:1px solid rgba(212,175,55,.2);outline-offset:6px}
+/* mihrab arches */
+.tile{border-radius:120px 120px 24px 24px;border:1px solid rgba(212,175,55,.35)}
+.t-big{border-radius:50% 50% 24px 24px / 160px 160px 24px 24px}
+.tile .cap{border:1px solid rgba(212,175,55,.3)}
+.shop{border-radius:50% 50% 24px 24px / 180px 180px 24px 24px;border:1px solid rgba(212,175,55,.35)}
+.chip{border-radius:40px 40px 16px 16px;text-align:center;align-items:center}
+.chip:hover{box-shadow:0 0 0 4px rgba(212,175,55,.12)}
+/* eight point star numbers and icons */
+.num{border:0;position:relative;color:#000;z-index:0;width:48px;height:48px}
+.num::before,.num::after{content:"";position:absolute;inset:6px;background:var(--gold);z-index:-1;border-radius:4px}
+.num::after{transform:rotate(45deg)}
+.step:hover .num{background:none;color:#000}
+.ico{border-radius:12px;border:1px solid rgba(212,175,55,.35);transform:rotate(45deg)}
+.ico svg{transform:rotate(-45deg)}
+@keyframes bob{from{transform:rotate(-45deg) translateY(-2px)}to{transform:rotate(-45deg) translateY(2px)}}
+.benefit .ico,.vi .ico{margin:8px}
+.ct svg{padding:2px}
+/* rosette behind the hero heading */
+.rosette{position:absolute;top:96px;left:50%;width:min(720px,140vw);aspect-ratio:1;margin-left:calc(min(720px,140vw) / -2);color:var(--gold);opacity:.13;pointer-events:none;z-index:0;animation:spin 24s var(--ease) infinite alternate}
+.rosette svg{width:100%;height:100%}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(45deg)}}
+.mrow i{width:16px;height:16px;transform:none;background:none;position:relative}
+.mrow i::before,.mrow i::after{content:"";position:absolute;inset:2px;background:var(--gold)}
+.mrow i::after{transform:rotate(45deg)}
+.final .box{border-color:rgba(212,175,55,.35);outline:1px solid rgba(212,175,55,.2);outline-offset:-10px}
+.nav{border-color:rgba(212,175,55,.35);outline:1px solid rgba(212,175,55,.12);outline-offset:3px}
+.faq details{border-color:rgba(212,175,55,.22)}
+.faq details[open]{border-color:rgba(212,175,55,.5)}
+footer{border-top-color:rgba(212,175,55,.3)}
+@media (max-width:600px){.orn>.c{width:32px;height:32px}.tile,.t-big{border-radius:90px 90px 20px 20px}.shop{border-radius:120px 120px 20px 20px}}
+@media (prefers-reduced-motion:reduce){.rosette{animation:none}}
+
 @media (max-width:1000px){
  .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
  .benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -322,6 +374,7 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
 
 <main id="main">
 <section class="hero" id="top">
+ <div class="rosette" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".6"><g id="ro"><rect x="50" y="50" width="100" height="100"/><rect x="50" y="50" width="100" height="100" transform="rotate(45 100 100)"/></g><use href="#ro" transform="rotate(22.5 100 100)"/><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="20"/><g id="pt"><path d="M100 4c6 10 6 18 0 26c-6-8-6-16 0-26z"/></g><use href="#pt" transform="rotate(45 100 100)"/><use href="#pt" transform="rotate(90 100 100)"/><use href="#pt" transform="rotate(135 100 100)"/><use href="#pt" transform="rotate(180 100 100)"/><use href="#pt" transform="rotate(225 100 100)"/><use href="#pt" transform="rotate(270 100 100)"/><use href="#pt" transform="rotate(315 100 100)"/></svg></div>
  <div class="sparks" id="sparks" aria-hidden="true"></div>
  <div class="wrap">
   <div class="reveal">
@@ -336,7 +389,7 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
     <span><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M128 16a88.1 88.1 0 0 0-88 88c0 75.3 80 132.2 83.4 134.6a8 8 0 0 0 9.2 0C136 236.2 216 179.3 216 104a88.1 88.1 0 0 0-88-88zm0 56a32 32 0 1 1-32 32 32 32 0 0 1 32-32z"/></svg><span data-t="p2">محل تقدر تزوره وتشوف بإيدك</span></span>
    </div>
   </div>
-  <div class="window reveal"><div class="par" id="par"><img src="banner.jpg" alt="مجوهرات حسن عبد الكريم، تاريخ من دهب" data-alt="banner" width="1320" height="556"></div></div>
+  <div class="window reveal orn"><div class="par" id="par"><img src="banner.jpg" alt="مجوهرات حسن عبد الكريم، تاريخ من دهب" data-alt="banner" width="1320" height="556"></div></div>
  </div>
 </section>
 
@@ -373,10 +426,12 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
  </div>
 </section>
 
+<div class="divider" aria-hidden="true"></div>
 <section class="tagline" aria-label="تاريخ من دهب">
  <div class="wrap"><h2 class="heading-2" id="tag"></h2></div>
 </section>
 
+<div class="divider" aria-hidden="true"></div>
 <section id="how" aria-labelledby="ht">
  <div class="wrap">
   <div class="sec-head reveal"><h2 class="heading-3" id="ht" data-t="ht">٣ خطوات وتستلم قطعتك</h2></div>
@@ -384,6 +439,7 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
  </div>
 </section>
 
+<div class="divider" aria-hidden="true"></div>
 <section id="visit" aria-labelledby="vt">
  <div class="wrap">
   <div class="sec-head reveal"><h2 class="heading-3" id="vt" data-t="vt">تعالى زورنا في ميامي</h2></div>
@@ -394,6 +450,7 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
  </div>
 </section>
 
+<div class="divider" aria-hidden="true"></div>
 <section id="faq" aria-labelledby="ft">
  <div class="wrap">
   <div class="sec-head reveal"><h2 class="heading-3" id="ft" data-t="ft">أسئلة بتتسأل كتير</h2></div>
@@ -401,9 +458,10 @@ footer{padding:48px 0;border-top:1px solid var(--s3)}
  </div>
 </section>
 
+<div class="divider" aria-hidden="true"></div>
 <section class="final" aria-labelledby="fct">
  <div class="wrap reveal">
-  <div class="box">
+  <div class="box orn">
    <img src="chains.jpg" alt="" loading="lazy">
    <h2 class="heading-3" id="fct" data-t="fct">سعر الذهب بيتغير كل يوم.<br>اسأل دلوقتي وخد السعر اللحظي</h2>
    <p class="body-3 muted" data-t="fcp">رسالة واحدة على واتساب، ونرد عليك بالسعر والمصنعية وصور المتاح.</p>
@@ -581,10 +639,10 @@ function render() {
   }).join('');
 
   document.getElementById('benefits').innerHTML = t.ben.map(b =>
-    `<div class="benefit"><div class="ico">${svg(b[0])}</div><h3 class="body-1">${b[1]}</h3><p class="body-6 muted">${b[2]}</p></div>`).join('');
+    `<div class="benefit orn"><div class="ico">${svg(b[0])}</div><h3 class="body-1">${b[1]}</h3><p class="body-6 muted">${b[2]}</p></div>`).join('');
 
   document.getElementById('steps').innerHTML = t.steps.map((s, i) =>
-    `<li class="step"><span class="num" aria-hidden="true">${nf(String(i + 1))}</span><h3 class="title-2">${s[0]}</h3><p class="body-6 muted">${s[1]}</p></li>`).join('');
+    `<li class="step orn"><span class="num" aria-hidden="true">${nf(String(i + 1))}</span><h3 class="title-2">${s[0]}</h3><p class="body-6 muted">${s[1]}</p></li>`).join('');
 
   const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('مجوهرات حسن عبد الكريم ميامي الإسكندرية');
   const c = (href, icon, label, val, cls, ltr) =>
@@ -605,10 +663,21 @@ function render() {
   document.querySelectorAll('a.wa').forEach(a => { a.href = wa(t[a.dataset.msg]); a.target = '_blank'; a.rel = 'noopener'; });
   const lg = document.getElementById('legal'); if (lg.dataset.k) lg.textContent = t[lg.dataset.k];
   document.querySelectorAll('.stagger').forEach(p => [...p.children].forEach((ch, i) => ch.style.setProperty('--i', i)));
+  addCorners();
   tagWords = [...document.querySelectorAll('#tag .w')];
   mqW1 = mq1.scrollWidth / 3; mqW2 = mq2.scrollWidth / 3;
   tick();
 }
+
+const CORNER = '<svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 57V16Q3 3 16 3h41"/><path d="M10 57V22q0-12 12-12h35" opacity=".45"/><path d="M17 17c11 0 15 9 8 13-6 3-10-5-4-7"/><path d="M28 6c4 4 4 8 0 11M6 28c4 4 8 4 11 0"/><circle cx="16" cy="16" r="2.6" fill="currentColor"/></svg>';
+function addCorners() {
+  document.querySelectorAll('.orn').forEach(el => {
+    if (el.querySelector(':scope>.c')) return;
+    el.insertAdjacentHTML('beforeend', ['tl','tr','bl','br'].map(k => `<span class="c ${k}" aria-hidden="true">${CORNER}</span>`).join(''));
+  });
+}
+const DIV = '<svg viewBox="0 0 520 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 20h150M362 20h150" opacity=".6"/><path d="M158 20c14 0 18-12 30-12 9 0 10 10 2 12 8 2 7 12-2 12-12 0-16-12-30-12zM362 20c-14 0-18-12-30-12-9 0-10 10-2 12-8 2-7 12 2 12 12 0 16-12 30-12z"/><path d="M200 20c10 0 14-9 22-9M200 20c10 0 14 9 22 9M320 20c-10 0-14-9-22-9M320 20c-10 0-14 9-22 9"/><g transform="translate(260 20)"><rect x="-11" y="-11" width="22" height="22" fill="currentColor"/><rect x="-11" y="-11" width="22" height="22" fill="currentColor" transform="rotate(45)"/><circle r="5" fill="#131209"/><circle r="2" fill="currentColor"/></g><circle cx="236" cy="20" r="2.5" fill="currentColor"/><circle cx="284" cy="20" r="2.5" fill="currentColor"/></svg>';
+document.querySelectorAll('.divider').forEach(d => d.innerHTML = DIV);
 
 function setMenu(open) {
   document.body.classList.toggle('menu-open', open);
